@@ -20,7 +20,7 @@ produce the same orders):
     free, at least two bars have passed since the last buy, the close
     sits at least 5 bps under its 30-bar mean (a dip, not a top),
     and the 120-bar return is no worse than -50 bps (not a falling
-    market). A slice is sold after 480 bars, or once it is 150 bps
+    market). A slice is sold after 480 bars, or once it is 135 bps
     above its fill price, or once it is 200 bps below it. Slices due
     for sale go out as one combined order; if that sale would be
     under the $100 minimum notional, the oldest not-yet-due slice is
@@ -54,7 +54,7 @@ CORE_TOPUP_MIN_UNITS = 25_000_000   # top the core up only when $25+ short
 SLICE_QUOTE_UNITS = 100_000_000    # one ladder slice: $100 (quote scale 6)
 MAX_SLICES = 4                # ladder slots
 HOLD_BARS = 480               # bars a slice is held before it is sold
-TAKE_BPS = 150                # sell a slice once it is this far above its fill
+TAKE_BPS = 135                # sell a slice once it is this far above its fill
 STOP_BPS = 200                # sell a slice once it is this far below its fill
 DIP_BPS = 5                   # buy a slice only this far under the 30-bar mean
 MEAN_BARS = 30                # bars in the dip mean
